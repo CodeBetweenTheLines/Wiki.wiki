@@ -4,4 +4,6 @@ Create a notation parser to handle simple dice notation. A valid submission will
 
 # Submissions
 
-- https://github.com/MartinRosenberg/DiceParser/
+- dantaro
+- bozarjp
+- [bleeblespoot](https://github.com/MartinRosenberg/DiceParser/)
